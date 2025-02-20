@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+    <resources>
+        <style name="CustomDateText" parent="TextAppearance.AppCompat">
+            <item name="android:textColor">#ffffff</item>  <!-- Cor dos números dos dias -->
+            <item name="android:textSize">16sp</item>      <!-- Tamanho do texto -->
+        </style>
+
+        <style name="CustomWeekDayText" parent="TextAppearance.AppCompat">
+            <item name="android:textColor">#0a0cb3</item>  <!-- Cor dos nomes dos dias da semana -->
+            <item name="android:textStyle">bold</item>     <!-- Negrito nos dias da semana -->
+        </style>
+
+         <style name="Theme.MyApp" parent="Theme.MaterialComponents.Light">
+            <item name="colorPrimary">#0000FF</item> <!-- Azul -->
+            <item name="colorPrimaryVariant">#0000AA</item>
+             <item name="colorOnPrimary">#FFFFFF</item>
+             <item name="colorAccent">#FF0000</item> <!-- Vermelho para o dia selecionado -->
+         </style>
+
+    </resources>
